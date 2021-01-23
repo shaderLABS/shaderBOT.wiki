@@ -11,4 +11,4 @@ An argument usually ends after a space, except if it's the last or only argument
 
 ## Time Notation
 Time arguments consist of one or multiple units that are chained together, e.g. `20min10s`, `1a`. \
-They must not exceed JavaScript's range of timestamps and support the following units: `a`, `mo`, `d`, `h`, `min`, `s`
+They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a`, `mo`, `d`, `h`, `min`, `s`
