@@ -28,16 +28,16 @@ There are two types: normal and severe warnings. The difference between them is 
 Lists a specific warning or all warnings of the specified user. It will only display expired warnings if the "expired" keyword is used.
 
 ### Creating Warnings
-`!warn create <"normal"\|"severe"> <@user\|userID\|username> [reason]` \
+`!warn create <"normal"|"severe"> <@user|userID|username> [reason]`
 
 ### Editing Warnings
 Please refer to the "[Editing](User-Moderation#editing)" section.
 
 ### Deleting Warnings
-`!warn delete <uuid\|reason>` \
+`!warn delete <uuid|reason>`
 
 ## Moderation Logs
-`!modlogs <@user\|userID\|username>` / `!mlogs <@user\|userID\|username>` / `!logs <@user\|userID\|username>` \
+`!modlogs <@user|userID|username>` / `!mlogs <@user|userID|username>` / `!logs <@user|userID|username>` \
 This command lists *everything* about the specified user: warnings, expired warnings, punishments (e.g. ban/kick/mute), past punishments and notes.
 
 ## Editing
