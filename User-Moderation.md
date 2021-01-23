@@ -21,8 +21,24 @@ The argument [`<time>`](General-Information#time-notation) must not be smaller t
 | `!note list <@user\|userID\|username>`          | Lists all notes of the specified user.        |
 
 ## Warnings
+There are two types: normal and severe warnings. The difference between them is how long they take to expire - normal warnings will expire after two weeks, severe ones after two months. When a user receives a new warning while still having active ones, the time needed for all of them to expire will be added (regardless of how much time has passed, e.g. a severe warning will always add two months).
+
+### Listing Warnings
+`!warn list <uuid | <@user|userID|username> ["expired"]` \
+Lists a specific warning or all warnings of the specified user. It will only display expired warnings if the "expired" keyword is used.
+
+### Creating Warnings
+`!warn create <"normal"\|"severe"> <@user\|userID\|username> [reason]` \
+
+### Editing Warnings
+Please refer to the "[Editing](User-Moderation#editing)" section.
+
+### Deleting Warnings
+`!warn delete <uuid\|reason>` \
 
 ## Moderation Logs
+`!modlogs <@user\|userID\|username>` / `!mlogs <@user\|userID\|username>` / `!logs <@user\|userID\|username>` \
+This command lists *everything* about the specified user: warnings, expired warnings, punishments (e.g. ban/kick/mute), past punishments and notes.
 
 ## Editing
 Every entry of features like notes, bans or mutes can be edited using `!edit`. \
