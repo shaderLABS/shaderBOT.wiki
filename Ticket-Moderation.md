@@ -6,3 +6,8 @@ Staff can manage tickets in any channel using the sub-commands of `!modticket`/`
 | close <ticketID\|ticketTitle>       | Closes an open ticket.                                 |
 | delete <ticketID\|ticketTitle>      | Permanently deletes a ticket.                          |
 | purgeuser <@user\|userID\|username> | Permanently deletes all tickets by the specified user. |
+
+Deleting the channel of a ticket will automatically close it.
+
+## Comments
+Nobody but the original author can edit comments. They can however be deleted by reacting to them with ❌❌❌:x: (preferred way) or by deleting the message.
