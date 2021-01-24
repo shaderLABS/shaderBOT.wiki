@@ -22,7 +22,7 @@ The argument [`<time>`](General-Information#time-notation) must not be smaller t
 Please refer to "[General Information](Home#warnings)" for more information.
 
 ### Listing Warnings
-`!warn list <uuid | <@user|userID|username> ["expired"]` \
+`!warn list <uuid | <@user|userID|username>> ["expired"]` \
 Lists a specific warning or all warnings of the specified user. It will only display expired warnings if the "expired" keyword is used.
 
 ### Creating Warnings
