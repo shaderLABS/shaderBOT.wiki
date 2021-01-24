@@ -57,6 +57,6 @@ You can use the UUID or reference a user. The latter will use the user's latest 
 Due to Discord's API limits, you can only purge up to 100 messages at a time that are less than two weeks old.
 
 ## Additional Information
-Please refrain from manually banning or kicking users, as the bot could miss it. This is due to the fact that it has to fetch the audit log in order to find out the executor and reason. The entry containing these details gets created *after* the ban/kick event is triggered. To circumvent this, the bot just waits a second. The Discord API is garbage in this aspect.
+Please refrain from manually banning or kicking users, as the bot could miss it. This is due to the fact that it has to fetch the audit log in order to find out the executor and reason. The entry containing these details gets created *after* the ban/kick event is fired. To circumvent this, the bot waits one second. The Discord API is garbage in this aspect.
 
 Mute evasion (i.e. rejoining the server in order to get rid of the mute role) is effectively impossible and attempts will be logged.
