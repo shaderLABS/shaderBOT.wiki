@@ -1,10 +1,11 @@
 ## Command Notation
-| Notation             | Meaning                     |
-|----------------------|-----------------------------|
-| \<argument\>         | required argument           |
-| [argument]           | optional argument           |
-| argument1\|argument2 | multiple possible arguments |
-| "text"               | argument with a fixed value |
+| Notation             | Meaning                                 |
+|----------------------|-----------------------------------------|
+| \<argument\>         | required argument                       |
+| [argument]           | optional argument                       |
+| argument1\|argument2 | multiple possible arguments             |
+| "text"               | argument with a fixed value             |
+| [...]                | last argument can be chained infinitely |
 
 ## Arguments with Spaces
 An argument usually ends after a space, except if it's the last or only argument of a command. In order to include spaces and prevent the desired argument from getting split into multiple arguments, you can wrap it in double quotes.
