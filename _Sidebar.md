@@ -1,6 +1,7 @@
 * [General Information](General-Information)
 * [Tickets](Tickets)
 * [Projects](Projects)
-* Moderation
+* Management
   * [User Moderation](User-Moderation)
-  * [Ticket Moderation](Ticket-Moderation)
+  * [Ticket Management](Ticket-Management)
+  * [Project Management](Project-Management)
