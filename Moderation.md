@@ -1,5 +1,3 @@
-
-
 ## Mute
 `!mute <@user|userID|username> <time> [reason]` \
 The argument [`<time>`](General-Information#time-notation) must not be smaller than 10 seconds.
@@ -53,6 +51,10 @@ You can use the UUID or reference a user. The latter will use the user's latest 
 | `note`         | `n`        | `<uuid\|<@user\|userID\|username>> <content>`            |
 | `warnreason`   | `wr`       | `<uuid\|<@user\|userID\|username>> <content>`            |
 | `warnseverity` | `ws`       | `<uuid\|<@user\|userID\|username>> <"normal"\|"severe">` |
+
+## Purging Messages
+`!purge <amount>` \
+Due to Discord's API limits, you can only purge up to 100 messages at a time that are less than two weeks old.
 
 ## Additional Information
 Please refrain from manually banning or kicking users, as the bot could miss it. This is due to the fact that it has to fetch the audit log in order to find out the executor and reason. The entry containing these details gets created *after* the ban/kick event is triggered. To circumvent this, the bot just waits a second. The Discord API is garbage in this aspect.
