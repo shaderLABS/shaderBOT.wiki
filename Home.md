@@ -17,10 +17,24 @@ An argument usually ends after a space, except if it's the last or only argument
 ## Warnings
 There are two types: normal and severe warnings. The difference between them is how long they take to expire - normal warnings will expire after two weeks, severe ones after two months. When a user receives a new warning while still having active ones, the time needed for all of them to expire will be added (regardless of how much time has passed, e.g. a severe warning will always add two months).
 
+Warnings will get expired at around 00:00 UTC every day.
+
+#### Example 1
+First severe warning is given on January 1st. It will expire on March 1st. \
+Second severe warning is given on January 1st. It will expire on May 1st. \
+Third normal warning is given on January 1st. It will expire on May 15th. \
+(Assumes that 1 month has 30 days.)
+
+#### Example 2
+First severe warning is given on January 1st. It will expire on March 1st. \
+Second severe warning is given on February 1st. It will expire on June 1st. \
+(Assumes that 1 month has 30 days.)
+
 ### View Warnings
 You can view *your own* warnings with the following command: `!warn list ["expired"]` \
 It will only display expired warnings if the "expired" keyword is used.
 
 ## Time Notation
 Time arguments consist of one or multiple units that are chained together, e.g. `20min10s`, `1a`. \
-They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a`, `mo`, `d`, `h`, `min`, `s`
+They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a` (year), `mo` (month), `d` (day), `h` (hour), `min` (minute), `s` (second) \
+As of right now, you can not use their non-abbreviated forms.
