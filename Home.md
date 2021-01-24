@@ -1,3 +1,5 @@
+# General Information
+
 ## Command Notation
 | Notation             | Meaning                                 |
 |----------------------|-----------------------------------------|
