@@ -8,7 +8,7 @@ You can toggle notifications about a project by using the command `!project noti
 You can ping users that want to receive notifications about your project using the command `!project ping`. Please refrain from using this command excessively.
 
 ## Change the Name or Description
-You can edit the description of your project channel using the command `!project description <description>`. Note that due to Discord's API limits, changing the description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed. There is currently no automated way to change the name of your channel, because it might require your channel to get moved around. Please contact a Staff member to change the name for you. This might change in the future.
+You can edit the description of your project channel using the command `!project description <description>`. The channel name is also editable using `!project name <name>`. If the channel does not get repositioned correctly, please contact an admin. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
 #### Why don't you just give Project Owners the Permission to manage their Channel?
 We have stopped giving this permission to new project owners because some have used it to delete their channel, which caused a lot of unsolvable drama. Because the channels were deleted, there was no way for us to find out what happened. This is not done to prevent people from removing their channel, but for making moderation during these situations possible. If you want your channel to be removed, please contact an admin.
 
