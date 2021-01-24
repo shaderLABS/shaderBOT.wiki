@@ -2,7 +2,7 @@
 * [Tickets](Tickets)
 * [Projects](Projects)
 * Management
-  * [User Moderation](User-Moderation)
+  * [Moderation](Moderation)
   * [Ticket Management](Ticket-Management)
   * [Project Management](Project-Management)
   * [Bot Configuration](Bot-Configuration)
