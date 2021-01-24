@@ -1,4 +1,4 @@
-* [General Information](General-Information)
+* [General Information](Home)
 * [Tickets](Tickets)
 * [Projects](Projects)
 * Management
