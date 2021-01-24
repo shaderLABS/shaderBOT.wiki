@@ -19,7 +19,7 @@ The argument [`<time>`](General-Information#time-notation) must not be smaller t
 | `!note list <@user\|userID\|username>`          | Lists all notes of the specified user.        |
 
 ## Warnings
-There are two types: normal and severe warnings. The difference between them is how long they take to expire - normal warnings will expire after two weeks, severe ones after two months. When a user receives a new warning while still having active ones, the time needed for all of them to expire will be added (regardless of how much time has passed, e.g. a severe warning will always add two months).
+Please refer to "[General Information](Home#warnings)" for more information.
 
 ### Listing Warnings
 `!warn list <uuid | <@user|userID|username> ["expired"]` \
