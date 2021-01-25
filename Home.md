@@ -35,6 +35,5 @@ You can view *your own* warnings with the following command: `!warn list ["expir
 It will only display expired warnings if the "expired" keyword is used.
 
 ## Time Notation
-Time arguments consist of one or multiple units that are chained together, e.g. `20min10s`, `1a`. \
-They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a` (year), `mo` (month), `d` (day), `h` (hour), `min` (minute), `s` (second) \
-As of right now, you can not use their non-abbreviated forms.
+Time arguments consist of one or multiple units that are chained together, e.g. `20min10s`, `1a`, `"1 minute 30 seconds"`. \
+They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a`/`y`/`year`/`years`, `mo`/`month`/`months`, `w`/`week`/`weeks` `d`/`day`/`days`, `h`/`hour`/`hours`, `min`/`minute`/`minutes`, `s`/`second`/`seconds`
