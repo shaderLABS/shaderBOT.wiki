@@ -36,4 +36,4 @@ It will only display expired warnings if the "expired" keyword is used.
 
 ## Time Notation
 Time arguments consist of one or multiple units that are chained together, e.g. `20min10s`, `1a`, `"1 minute 30 seconds"`. \
-They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a`/`y`/`year`/`years`, `mo`/`month`/`months`, `w`/`week`/`weeks` `d`/`day`/`days`, `h`/`hour`/`hours`, `min`/`mins`/`minute`/`minutes`, `s`/`sec`/`secs`/`second`/`seconds`
+They must not exceed [JavaScript's range of timestamps](https://262.ecma-international.org/5.1/#sec-15.9.1.1) and support the following units: `a`/`y`/`year`/`years`, `mo`/`month`/`months`, `w`/`week`/`weeks`, `d`/`day`/`days`, `h`/`hour`/`hours`, `min`/`mins`/`minute`/`minutes`, `s`/`sec`/`secs`/`second`/`seconds`
