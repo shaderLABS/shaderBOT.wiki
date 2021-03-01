@@ -22,11 +22,11 @@ The argument [`<time>`](General-Information#time-notation) must not be smaller t
 Please refer to "[General Information](Home#warnings)" for more information.
 
 ### Listing Warnings
-`!warn list <uuid | <@user|userID|username>> ["expired"]` \
-Lists a specific warning or all warnings of the specified user. It will only display expired warnings if the "expired" keyword is used.
+`!warn list <uuid | <@user|userID|username>>` \
+Lists a specific warning or all warnings of the specified user.
 
 ### Creating Warnings
-`!warn create <"normal"|"severe"> <@user|userID|username> [reason]`
+`!warn create <severity> <@user|userID|username> [reason]`
 
 ### Editing Warnings
 Please refer to the "[Editing](User-Moderation#editing)" section.
@@ -36,7 +36,7 @@ Please refer to the "[Editing](User-Moderation#editing)" section.
 
 ## Moderation Logs
 `!modlogs <@user|userID|username>` / `!mlogs <@user|userID|username>` / `!logs <@user|userID|username>` \
-This command lists *everything* about the specified user: warnings, expired warnings, punishments (e.g. ban/kick/mute), past punishments and notes.
+This command lists *everything* about the specified user: warnings, punishments (e.g. ban/kick/mute), notes and past punishments.
 
 ## Editing
 Every entry of features like notes, bans or mutes can be edited using `!edit`. \
@@ -50,7 +50,7 @@ You can use the UUID or reference a user. The latter will use the user's latest 
 | `mutereason`   | `mr`       | `<uuid\|<@user\|userID\|username>> <content>`            |
 | `note`         | `n`        | `<uuid\|<@user\|userID\|username>> <content>`            |
 | `warnreason`   | `wr`       | `<uuid\|<@user\|userID\|username>> <content>`            |
-| `warnseverity` | `ws`       | `<uuid\|<@user\|userID\|username>> <"normal"\|"severe">` |
+| `warnseverity` | `ws`       | `<uuid\|<@user\|userID\|username>> <severity>` |
 
 ## Purging Messages
 `!purge <amount>` \
