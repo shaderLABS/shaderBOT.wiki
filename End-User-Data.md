@@ -1,6 +1,6 @@
 ## Deletion
 Users may request to delete their end user data. Only Administrators can do this by using `!eraseEUD <@user|userID|username>`.
-The command will delete every piece of end user data associated to the specified user, including things like tickets, comments and cached attachments. 
+The command will delete every piece of end user data that is stored in our database and associated to the specified user, including things like tickets, comments and cached attachments. 
 
 Note that snowflakes are not considered end user data (and thus warnings, punishments, etc. will be unaffected):
 
