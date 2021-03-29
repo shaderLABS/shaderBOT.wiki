@@ -12,7 +12,7 @@ You can get a list of all commands (including short descriptions) that you are a
 | [...]                | last argument can be chained infinitely |
 
 ## Arguments with Spaces
-An argument usually ends after a space, except if it's the last or only argument of a command. In order to include spaces and prevent the desired argument from getting split into multiple arguments, you can wrap it in double quotes.
+An argument usually ends after a space, except if it's the last or only argument of a command. In order to include spaces and prevent the desired argument from getting split into multiple arguments, you can wrap it in double quotes. If you want or need double quotes in an argument, you can escape them (`\"`).
 
 ## Warnings
 Warnings have severity levels ranging from 0 to 3. If you have too many warnings, you will get automatically punished (i.e. muted, temporarily banned or permanently banned). Warnings do not expire, but their influence on these punishments will decrease over time. The higher their severity level is, the longer they will take to decay and the more they will contribute to the punishment system. Severity level 0 warnings do not have any influence on this system, but receiving one may still cause automatic punishment if you have too many existing warnings.
