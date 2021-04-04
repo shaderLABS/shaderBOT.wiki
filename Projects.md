@@ -1,7 +1,7 @@
 Projects are text channels linked to things like shader packs, resource packs or useful tools. They can have one or multiple owners who can manage the channel and related tickets as well as notify/ping users about updates or announcements.
 
 ## Project Notifications
-You can toggle notifications about a project by using the command `!project notify <#project>` in the management channel. This command does not work in any other channels, e.g. the channel of the project.
+You can toggle notifications about a project by using the command `!notify <#project>` in the management channel. This command does not work in any other channels, e.g. the channel of the project.
 
 # For Project Owners
 ## Send Project Notifications
