@@ -11,3 +11,6 @@ Deleting the channel of a ticket will automatically close it.
 
 ## Comments
 Nobody but the original author can edit comments. However, staff can delete them by reacting with :x: (preferred way) or by deleting the message.
+
+## Commands
+At the moment, only `!purge` can be used in ticket channels, others will be simply deleted.
