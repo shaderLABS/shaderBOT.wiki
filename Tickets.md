@@ -20,7 +20,7 @@ Editing the title or description of tickets more than twice per 10 minutes may c
 You can delete comments by reacting with :x: to the respective message.
 
 ## Open/Close Tickets
-You can open and close tickets by using the commands `!ticket open <ticketID|ticketTitle>` or `!ticket close <ticketID|ticketTitle>` in the ticket management channel. This action can be performed by the author of the ticket, by the owner(s) of the project that the ticket is related to and by staff. Opening a ticket can take a while depending on the amount of comments. Closing a ticket deletes its channel, but does not delete the ticket itself.
+You can open and close tickets by using the commands `!ticket open <ticketID|ticketTitle>` or `!ticket close <ticketID|ticketTitle|#ticketChannel>` in the ticket management channel. This action can be performed by the author of the ticket, by the owner(s) of the project that the ticket is related to and by staff. Opening a ticket can take a while depending on the amount of comments. Closing a ticket deletes its channel, but does not delete the ticket itself.
 
 ## Deleting Tickets
 Only staff can delete tickets, mainly for moderation purposes. If you feel like your ticket should be permanently deleted, feel free to contact them.
