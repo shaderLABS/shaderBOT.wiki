@@ -34,6 +34,10 @@ Please refer to the "[Editing](User-Moderation#editing)" section.
 ### Deleting Warnings
 `!warn delete <uuid|reason>`
 
+### Manually triggering the Punishment System
+`!warn trigger <@user|userID|username>` \
+Triggers the automatic punishment system for the specified user, which is useful after e.g. editing the severity of a warning.
+
 ## Moderation Logs
 `!modlogs <@user|userID|username>` / `!mlogs <@user|userID|username>` / `!logs <@user|userID|username>` \
 This command lists *everything* about the specified user: warnings, punishments (e.g. ban/kick/mute), notes and past punishments.
