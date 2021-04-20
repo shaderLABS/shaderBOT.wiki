@@ -10,6 +10,9 @@ You can ping users that want to receive notifications about your project using t
 ## Mute Users
 You can mute and unmute other users for an indefinite amount of time with the commands `!project mute <@user|userID|username>` and `!project unmute <@user|userID|username>`. This will stop them from writing messages and adding reactions in your channel.
 
+## External Issue Tracker
+You can use the command `!project tracker [issueTrackerURL]` for setting an URL to an external issue tracker (or removing it, if no arguments are provided). This disables the inbuilt one for your project and redirects users (using the provided URL) when they try to create a ticket. 
+
 ## Change the Name or Description
 You can edit the description of your project channel using the command `!project description <description>`. The channel name is also editable using `!project name <name>`. If the channel does not get repositioned correctly, please contact an admin. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
 
