@@ -5,8 +5,8 @@ You can create tickets using the `!ticket create` command. The bot will proceed 
 
 | Property    | Requirements                                                  |
 |-------------|---------------------------------------------------------------|
-| Title       | 2 - 32 characters; must be unique                             |
 | Project     | must mention a valid project                                  |
+| Title       | 2 - 32 characters; must be unique                             |
 | Description | < 1024 characters; can only be empty if there are attachments |
 
 ## Creating Comments
