@@ -8,4 +8,5 @@
   * [Project Management](Project-Management)
   * [Bot Configuration](Bot-Configuration)
   * [Pastas](Pastas)
+  * [Automatic Responses](Automatic-Responses)
   * [Backups](Backups)
