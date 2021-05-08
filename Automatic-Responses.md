@@ -6,13 +6,14 @@ You can create an automatic response using `!autoresponse create <JSON>`, where 
     "flags": "", // regex flags, e.g. "i" for case insensitivity (optional)
     "message": "", // content of the message (required unless "embed" is specified)
     "embed": {}, // embed constructor (required, unless "message" is specified)
+    "attachments": [""], // attachment URLs (optional)
     "directMessage": false, // if true, the bot will send the message as a DM or in the bot channel if the DM fails (optional, false by default)
     "deleteAfter": 10, // seconds after which the auto response message will be deleted (optional)
     "maxMemberDuration": 100 // if specified, users that have been a member of the server for a bigger amount of time than the one specified (in seconds) will not be able to trigger the automatic response (optional)
 }
 ```
 In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. \
-Additionally, you can use the `files: [""]` property for attaching files. Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
+Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
 
 ## Reading/Listing Automatic Responses
 You can display the raw JSON data of an automatic response using `!autoresponse read [regex]`. If you don't specify the `[regex]` argument, the bot will send a list of all automatic responses instead.
