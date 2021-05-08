@@ -3,6 +3,7 @@ You can create an automatic response using `!autoresponse create <JSON>`, where 
 ```jsonc
 {
     "regex": "", // regex that will trigger the automatic response if it matches the message content (required)
+    "flags": "", // regex flags, e.g. "i" for case insensitivity (optional)
     "message": "", // content of the message (required unless "embed" is specified)
     "embed": {}, // embed constructor (required, unless "message" is specified)
     "directMessage": false, // if true, the bot will send the message as a DM or in the bot channel if the DM fails (optional, false by default)
