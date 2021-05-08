@@ -13,7 +13,7 @@ You can create an automatic response using `!autoresponse create <JSON>`, where 
 }
 ```
 In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. \
-Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
+When specifying the regular expression, make sure to escape every backslash (`\\`) because JavaScript consumes them by default. Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
 
 ## Reading/Listing Automatic Responses
 You can display the raw JSON data of an automatic response using `!autoresponse read [regex]`. If you don't specify the `[regex]` argument, the bot will send a list of all automatic responses instead.
