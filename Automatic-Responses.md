@@ -9,7 +9,8 @@ You can create an automatic response using `!autoresponse create <JSON>`, where 
     "attachments": [""], // attachment URLs (optional)
     "directMessage": false, // if true, the bot will send the message as a DM or in the bot channel if the DM fails (optional, false by default)
     "deleteAfter": 10, // seconds after which the auto response message will be deleted (optional)
-    "maxMemberDuration": 100 // if specified, users that have been a member of the server for a bigger amount of time than the one specified (in seconds) will not be able to trigger the automatic response (optional)
+    "maxMemberDuration": 100, // if specified, users that have been a member of the server for a bigger amount of time than the one specified (in seconds) will not be able to trigger the automatic response (optional)
+    "cooldown": 10 // the response cooldown in seconds (optional)
 }
 ```
 In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. \
