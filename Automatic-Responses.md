@@ -2,6 +2,7 @@
 You can create an automatic response using `!autoresponse create <JSON>`, where `<JSON>` is a code block containing the following data:
 ```jsonc
 {
+    "alias": "", // name that will be used to reference the automatic response (required)
     "regex": "", // regex that will trigger the automatic response if it matches the message content (required)
     "flags": "", // regex flags, e.g. "i" for case insensitivity (optional)
     "message": "", // content of the message (required unless "embed" is specified)
@@ -17,10 +18,10 @@ In order to create the embed object, visit https://leovoel.github.io/embed-visua
 When specifying the regular expression, make sure to escape every backslash (`\\`) because JavaScript consumes them by default. Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
 
 ## Reading/Listing Automatic Responses
-You can display the raw JSON data of an automatic response using `!autoresponse read [regex]`. If you don't specify the `[regex]` argument, the bot will send a list of all automatic responses instead.
+You can display the raw JSON data of an automatic response using `!autoresponse read [alias]`. If you don't specify the `[alias]` argument, the bot will send a list of all automatic responses instead.
 
 ## Updating an Automatic Response
-You can update an automatic response using `!autoresponse update <regex> <path> <JSONValue>`, where `<path>` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `JSONValue` is the new value (must be valid JSON).
+You can update an automatic response using `!autoresponse update <alias> <path> <JSONValue>`, where `<path>` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `JSONValue` is the new value (must be valid JSON).
 
 ## Deleting an Automatic Response
-You can delete an automatic response using `!autoresponse delete <regex>`.
+You can delete an automatic response using `!autoresponse delete <alias>`.
