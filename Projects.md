@@ -1,14 +1,14 @@
 Projects are text channels linked to things like shader packs, resource packs or useful tools. They can have one or multiple owners who can manage the channel and related tickets as well as notify/ping users about updates or announcements.
 
 ## Project Notifications
-You can toggle notifications about a project by using the command `!notify <#project>` in the management channel. This command does not work in any other channels, e.g. the channel of the project.
+You can toggle notifications about a project by using the commands `!subscribe <#project>` and `!unsubscribe <#project>` in the bot channel. This command does not work in any other channels, e.g. the channel of the project.
 
 # For Project Owners
 ## Send Project Notifications
 You can ping users that want to receive notifications about your project using the command `!project ping`. Please refrain from using this command excessively.
 
 ## Mute Users
-You can mute and unmute other users for an indefinite amount of time with the commands `!project mute <@user|userID|username>` and `!project unmute <@user|userID|username>`. This will stop them from writing messages and adding reactions in your channel.
+You can mute and unmute other users for an indefinite amount of time with the commands `!project mute <@user|userID|username>` and `!project unmute <@user|userID|username>`. This will stop them from writing messages and adding reactions in your channel and any related ticket channels.
 
 ## External Issue Tracker
 You can use the command `!project tracker [issueTrackerURL]` for setting an URL to an external issue tracker (or removing it, if no arguments are provided). This disables the inbuilt one for your project and redirects users (using the provided URL) when they try to create a ticket. 
