@@ -20,4 +20,4 @@ You can edit the description of your project channel using the command `!project
 We have stopped giving this permission to new project owners because some have used it to delete their channel, which led to unsolvable situations in which there was no way for us to find out what happened. This is not done to prevent people from removing their channel, but for making moderation during these kinds of situations possible. If you want your channel to be removed, please contact an admin.
 
 ## Managing Tickets that refer to your Project
-You can open and close tickets referring to your project from anyone using the regular `!ticket open <ticketID|ticketTitle>` and `!ticket close <ticketID|ticketTitle>` commands in the management channel. Please refer to [Tickets](Tickets) for more information.
+You can open and close tickets referring to your project from anyone using the regular `!ticket open <ticketID|ticketTitle>` and `!ticket close <ticketID|ticketTitle>` commands in the bot channel. Please refer to [Tickets](Tickets) for more information.
