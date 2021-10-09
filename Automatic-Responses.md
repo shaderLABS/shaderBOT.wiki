@@ -1,5 +1,13 @@
 ## Creating an Automatic Response
-You can create an automatic response using `!autoresponse create <JSON>`, where `<JSON>` is a code block containing the following data:
+You can create an automatic response using `/autoresponse create`, where the `alias` argument is used to reference it and the `regex` argument is the regular expression that will trigger the automatic response. When specifying the regular expression, make sure to escape every backslash (`\\`) because JavaScript consumes them by default. In order to fill it with content, you must use the `/autoresponse update` command.
+
+## Reading/Listing Automatic Responses
+You can display the raw JSON data of an automatic response using `/autoresponse read`. If you don't specify the `alias` argument, the bot will send a list of all automatic responses instead.
+
+## Updating an Automatic Response
+You can update an automatic response using `/autoresponse update`, where `path` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `value` is the new value (must be valid JSON). Not providing a value will delete the JSON key, and updating a non-existent key will automatically create it.
+
+An automatic response can contain the following data:
 ```jsonc
 {
     "alias": "", // name that will be used to reference the automatic response (required)
@@ -17,11 +25,5 @@ You can create an automatic response using `!autoresponse create <JSON>`, where 
 In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. \
 When specifying the regular expression, make sure to escape every backslash (`\\`) because JavaScript consumes them by default. Every instance of `{user}` in the embed and message will be replaced with a mention of the user that triggered the automatic response.
 
-## Reading/Listing Automatic Responses
-You can display the raw JSON data of an automatic response using `!autoresponse read [alias]`. If you don't specify the `[alias]` argument, the bot will send a list of all automatic responses instead.
-
-## Updating an Automatic Response
-You can update an automatic response using `!autoresponse update <alias> <path> <JSONValue>`, where `<path>` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `JSONValue` is the new value (must be valid JSON).
-
 ## Deleting an Automatic Response
-You can delete an automatic response using `!autoresponse delete <alias>`.
+You can delete an automatic response using `/autoresponse delete`.
