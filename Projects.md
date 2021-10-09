@@ -8,7 +8,7 @@ You can toggle notifications about a project by using the commands `/subscribe` 
 You can ping users that want to receive notifications about your project using the command `/project ping`.
 
 ## Mute Users
-You can mute and unmute other users for an indefinite amount of time with the commands `!project mute` and `!project unmute`. This will stop them from writing messages and adding reactions in your channel.
+You can mute and unmute other users for an indefinite amount of time with the commands `/project mute` and `/project unmute`. This will stop them from writing messages and adding reactions in your channel.
 
 ## Change the Name or Description
 You can edit the description of your project channel using the command `/project description`. The channel name is also editable using `/project name`. If the channel does not get repositioned correctly, please contact an admin. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
