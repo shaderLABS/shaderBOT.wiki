@@ -1,7 +1,5 @@
 * [General Information](Home)
-* [Tickets](Tickets)
 * [Projects](Projects)
-* [End User Data](End-User-Data)
 * Management
   * [Moderation](Moderation)
   * [Ticket Management](Ticket-Management)
