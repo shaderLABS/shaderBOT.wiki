@@ -1,5 +1,5 @@
 # General Information
-You can get a list of all commands (including short descriptions) that you are allowed to execute by using `/help`.
+You can get a list of all commands (including short descriptions and arguments) by typing `/` into the chat box.
 
 ## Warnings
 Warnings have severity levels ranging from 0 to 3. If you have too many warnings, you will get automatically punished (i.e. muted, temporarily banned or permanently banned). Warnings do not expire, but their influence on these punishments will decrease over time. The higher their severity level is, the longer they will take to decay and the more they will contribute to the punishment system. Severity level 0 warnings do not have any influence on this system, but receiving one may still cause automatic punishment if you have too many existing warnings.
