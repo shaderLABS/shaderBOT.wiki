@@ -18,3 +18,7 @@ We have stopped giving this permission to new project owners because some have u
 
 ## Pin Messages
 You pin messages by reacting with :pushpin:. If the message is already pinned, it will be unpinned instead.
+
+## Banners
+Every day at 00:00 UTC, the server banner will rotate to a new image submitted by project owners. The bot will always pick the least recent image or randomly choose between projects who have not had their banner image picked before.
+You can set or remove your image submission (PNG/JPEG/WebP) using `/project banner`. This feature requires a level 2 boost.
