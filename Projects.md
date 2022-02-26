@@ -21,4 +21,4 @@ You pin messages by reacting with :pushpin:. If the message is already pinned, i
 
 ## Banners
 Every day at 00:00 UTC, the server banner will rotate to a new image submitted by project owners. The bot will always pick the least recent image or randomly choose between projects who have not had their banner image picked before.
-You can set or remove your image submission (PNG/JPEG/WebP) using `/project banner`. This feature requires a level 2 boost.
+You can set or remove your image submission (PNG/JPEG/WebP) using `/project banner`. The image should show off your work and can contain details about your shader or resource pack. The standard banner recommendations apply, i.e. the image should be at least 960x450 and have an aspect ratio of 16:9. This feature requires a level 2 boost.
