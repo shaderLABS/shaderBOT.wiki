@@ -22,3 +22,17 @@ You pin messages by reacting with :pushpin:. If the message is already pinned, i
 ## Banners
 Every day at 00:00 UTC, the server banner will rotate to a new image submitted by project owners. The bot will always pick the least recent image or randomly choose between projects who have not had their banner image picked before.
 You can set or remove your image submission (PNG/JPEG/WebP) using `/project banner`. The image should show off your work and can contain details about your shader or resource pack. The standard banner recommendations apply, i.e. the image should be at least 960x450 and have an aspect ratio of 16:9. This feature requires a level 2 boost.
+
+## Webhooks
+You can generate a secret key and print available endpoints using `/project webhook`. If you accidentally leak your secret key, you must regenerate it as soon as possible by running the same command again. 
+
+### Release Endpoint
+Webhooks received on this endpoint trigger release notifications and ping all subscribers. At the moment, only webhooks sent by GitHub release events are integrated. Other webhooks trigger a generic notification message. If you want another service to be supported, feel free to create an issue.
+
+### Example Setup (GitHub Releases)
+1. Run `/project webhook` in your project channel.
+2. Create a new webhook in your repository settings.
+3. Enter the "Release Endpoint" URL into the "Payload URL" field.
+4. Set the content type to `application/json`.
+5. Enter your secret key into the "Secret" field.
+6. Pick "Let me select individual events." and check releases. Keep in mind that every event which you select will ping your subscribers.
