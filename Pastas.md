@@ -5,7 +5,7 @@ You can create a pasta using `/modpasta create`, where the `alias` argument is u
 You can display the raw JSON data of a pasta using `/modpasta read`.
 
 ## Updating a Pasta
-You can update a pasta using `/modpasta update`, where `path` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `value` is the new value (must be valid JSON). Not providing a value will delete the JSON key, and updating a non-existent key will automatically create it.
+You can update a pasta using `/modpasta update`, where `path` is the path to the object or value which you want to replace (separated using dots, e.g. `embedData.author.name`) and `value` is the new value (must be valid JSON). Not providing a value will delete the JSON key, and updating a non-existent key will automatically create it.
 
 A pasta can contain the following data:
 ```jsonc
@@ -16,7 +16,7 @@ A pasta can contain the following data:
     "attachmentURLs": [""] // attachment URLs (optional)
 }
 ```
-In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. Pastas must contain at least a `message` or an `embed` property.
+In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. Pastas must contain at least a `content` or an `embedData` property.
 
 ## Deleting a Pasta
 You can delete a pasta using `/modpasta delete`.
