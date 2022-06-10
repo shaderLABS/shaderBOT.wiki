@@ -11,9 +11,9 @@ A pasta can contain the following data:
 ```jsonc
 {
     "alias": "", // alias used to view and manage the pasta (required)
-    "message": "", // content of the message (required unless "embed" is specified)
-    "embed": {}, // embed constructor (required, unless "message" is specified)
-    "attachments": [""] // attachment URLs (optional)
+    "content": "", // content of the message (required unless "embedData" is specified)
+    "embedData": {}, // embed constructor (required, unless "content" is specified)
+    "attachmentURLs": [""] // attachment URLs (optional)
 }
 ```
 In order to create the embed object, visit https://leovoel.github.io/embed-visualizer/. Pastas must contain at least a `message` or an `embed` property.
