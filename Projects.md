@@ -11,13 +11,10 @@ You can ping users that want to receive notifications about your project using t
 You can mute and unmute other users for an indefinite amount of time with the commands `/project mute` and `/project unmute`. This will stop them from writing messages and adding reactions in your channel.
 
 ## Change the Name or Description
-You can edit the description of your project channel using the command `/project description`. The channel name is also editable using `/project name`. If the channel does not get repositioned correctly, please contact an admin. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
-
-#### Why don't you just give Project Owners the Permission to manage their Channel?
-We have stopped giving this permission to new project owners because some have used it to delete their channel, which led to unsolvable situations in which there was no way for us to find out what happened. This is not done to prevent people from removing their channel, but for making moderation during these kinds of situations possible. If you want your channel to be removed, please contact an admin.
+You can edit the name and description of your project channel using the command `/project edit`. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
 
 ## Pin Messages
-You pin messages by reacting with :pushpin:. If the message is already pinned, it will be unpinned instead.
+You pin messages by reacting with :pushpin: or by right clicking on the message and using Apps > Pin/Unpin Message. If the message is already pinned, it will be unpinned instead.
 
 ## Banners
 Every day at 00:00 UTC, the server banner will rotate to a new image submitted by project owners. The bot will always pick the least recent image or randomly choose between projects who have not had their banner image picked before.
