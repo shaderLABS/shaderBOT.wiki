@@ -5,7 +5,7 @@ You can create an automatic response using `/automaticresponse create`, where th
 You can display the raw JSON data of an automatic response using `/automaticresponse read`. If you don't specify the `alias` argument, the bot will send a list of all automatic responses instead.
 
 ## Updating an Automatic Response
-You can update an automatic response using `/automaticresponse update`, where `path` is the path to the object or value which you want to replace (separated using dots, e.g. `embed.author.name`) and `value` is the new value (must be valid JSON). Not providing a value will delete the JSON key, and updating a non-existent key will automatically create it.
+You can update an automatic response using `/automaticresponse update`, where `path` is the path to the object or value which you want to replace (separated using dots, e.g. `embedData.author.name`) and `value` is the new value (must be valid JSON). Not providing a value will delete the JSON key, and updating a non-existent key will automatically create it.
 
 An automatic response can contain the following data:
 ```jsonc
