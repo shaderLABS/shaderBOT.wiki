@@ -1,4 +1,4 @@
-Projects can be managed by using the sub-commands of `modproject`/`mproject`.
+Projects can be managed by using the sub-commands of `/modproject`.
 
 ## Creating Projects
 `/modproject setup` \
