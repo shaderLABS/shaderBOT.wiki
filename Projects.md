@@ -14,7 +14,7 @@ You can mute and unmute other users for an indefinite amount of time with the co
 You can edit the name and description of your project channel using the command `/project edit`. Note that due to Discord's API limits, changing the name or description more than twice per 10 minutes will cause the change to appear after a few more minutes have passed.
 
 ## Pin Messages
-You pin messages by reacting with :pushpin: or by right clicking on the message and using Apps > Pin/Unpin Message. If the message is already pinned, it will be unpinned instead.
+You can pin messages by using `Right Click/Hold Message > Apps > Pin/Unpin`. If the message is already pinned, it will be unpinned instead.
 
 ## Banners
 Every day at 00:00 UTC, the server banner will rotate to a new image submitted by project owners. The bot will always pick the least recent image or randomly choose between projects who have not had their banner image picked before.
