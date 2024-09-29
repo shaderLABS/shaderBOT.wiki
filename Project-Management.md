@@ -8,7 +8,7 @@ This will initialize the current channel as a project channel.
 `/modproject owner add` and `/modproject owner remove` \
 These commands are used to add or remove owners from the project.
 
-## Archiving and unarchiving Projects
+## Archiving and Unarchiving Projects
 You can (un)archive projects by moving them into or out of an archive category specified in `settings.json`. This will automatically delete/create the project role and restrict certain project-related features (e.g. ticket creation, channel management).
 
 ## Deleting Projects
