@@ -24,12 +24,12 @@ You can set or remove your image submission (PNG/JPEG/WebP) using `/project bann
 You can generate a secret key and print available endpoints using `/project webhook`. If you accidentally leak your secret key, you must regenerate it as soon as possible by running the same command again. 
 
 ### Release Endpoint
-Webhooks received on this endpoint trigger release notifications and ping all subscribers. At the moment, only webhooks sent by GitHub release events are integrated. Other webhooks trigger a generic notification message. If you want another service to be supported, feel free to create an issue.
+Webhooks received on this endpoint trigger release notifications and ping all subscribers. At the moment, only webhooks sent by GitHub release events are supported. If you want another service to be supported, feel free to create an issue.
 
 ### Example Setup (GitHub Releases)
 1. Run `/project webhook` in your project channel.
 2. Create a new webhook in your repository settings.
 3. Enter the "Release Endpoint" URL into the "Payload URL" field.
-4. Set the content type to `application/json`.
+4. All current content type options are supported (both `application/x-www-form-urlencoded` and `application/json`). You can use any of them.
 5. Enter your secret key into the "Secret" field.
-6. Pick "Let me select individual events." and check releases. Keep in mind that every event which you select will ping your subscribers.
+6. Pick "Let me select individual events." and check the release event, or pick "Send me everything.".
